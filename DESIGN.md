@@ -3,7 +3,7 @@
 > **Status 26 October 2026.** The cobalt + ice system and the six `/lab` directions are **retired**.
 > The working direction is **The Rundown**: a light-first broadcast edit desk, warm paper and ink,
 > one safety-orange signal, hard rules, timecode rails, and real clips. The full visual, functional,
-> and QA contract is [`FRONTEND_PROMPT.md`](FRONTEND_PROMPT.md); this file is the durable summary.
+> and QA contract is [`FRONTEND_PROMPT.md`](docs/archive/FRONTEND_PROMPT.md); this file is the durable summary.
 >
 > The frontend is owned by an **external builder**. The current `apps/web` and `apps/site`
 > presentation is still the rejected cobalt/ice implementation and must not be used as a reference.

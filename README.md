@@ -2,7 +2,7 @@
 
 AI video repurposing SaaS. Long-form horizontal video in, vertical 9:16 captioned clips out.
 
-**Start here:** [CLIPMAX.md](CLIPMAX.md) is the master plan and continuation file. It records what is
+**Start here:** [CLIPMAX.md](docs/archive/CLIPMAX.md) is the master plan and continuation file. It records what is
 built, what is proven, what is blocked, and the exact next task. Read it before changing anything.
 
 This repository is the production monorepo: a Next.js web app, Supabase schema and RLS, Cloudflare R2
@@ -15,7 +15,7 @@ to hosted Supabase and R2, so both services run natively on the developer's mach
 [Open the static design preview](https://aarav.runs-on.dev/clipmax/) (source: [apps/site](apps/site)).
 
 The frontend has been **rejected**. Track B is assigned to an external builder; the brief is
-[FRONTEND_PROMPT.md](FRONTEND_PROMPT.md). The working direction is **The Rundown**: a light-first
+[FRONTEND_PROMPT.md](docs/archive/FRONTEND_PROMPT.md). The working direction is **The Rundown**: a light-first
 broadcast edit desk with warm paper and ink, one safety-orange signal, timecode rails, and real
 clips. The builder delivers 5–10 coded references first, then one full-app build; the founder
 reviews the references before the final direction is locked.
@@ -34,7 +34,7 @@ and Razorpay credentials. The preview routes state that boundary instead of show
 | 2     | Supabase schema, RLS, credits, job queue            | **Complete**; six applied to hosted, seventh hardening migration pending         |
 | 3     | R2 presigned upload API + project lifecycle         | **Code complete** (needs R2 keys)                                                |
 | 4     | Worker pipeline: transcribe → highlights → render   | **Code complete** (needs R2 keys and an AI provider)                             |
-| 5     | Frontend: landing, auth, studio, results, billing   | **Rejected; external rebuild** from [FRONTEND_PROMPT.md](FRONTEND_PROMPT.md)     |
+| 5     | Frontend: landing, auth, studio, results, billing   | **Rejected; external rebuild** from [FRONTEND_PROMPT.md](docs/archive/FRONTEND_PROMPT.md)     |
 | 6     | Razorpay webhook + credit enforcement               | **Code complete** (needs test/live Razorpay keys)                                |
 | 7     | Hardening, deploy, launch                           | **In progress** — static preview live; production needs credentials and a domain |
 

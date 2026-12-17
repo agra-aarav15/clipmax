@@ -6,7 +6,7 @@ import type { ReactNode } from "react";
 import { ClipMaxMark } from "../../../../web/src/components/brand/clipmax-mark";
 
 const REPO_URL = "https://github.com/agra-aarav15/clipmax";
-const PLAN_URL = `${REPO_URL}/blob/main/CLIPMAX.md`;
+const PLAN_URL = `${REPO_URL}/blob/main/docs/archive/CLIPMAX.md`;
 
 export const metadata: Metadata = {
   title: "Six directions",
