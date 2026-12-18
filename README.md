@@ -1,3 +1,5 @@
+ClipMax was an early prototype. The active product is ClipBlitz: https://github.com/agra-aarav15/clipblitz-ai-shorts
+
 # ClipMax
 
 AI video repurposing SaaS. Long-form horizontal video in, vertical 9:16 captioned clips out.
